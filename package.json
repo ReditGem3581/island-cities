@@ -1,0 +1,16 @@
+{
+  "name": "island-cities",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "tsc",
+    "watch": "tsc --watch",
+    "lint": "eslint . --ext .ts"
+  },
+  "devDependencies": {
+    "eslint": "^8.47.0",
+    "typescript": "^5.2.2",
+    "@typescript-eslint/parser": "^6.14.0",
+    "@typescript-eslint/eslint-plugin": "^6.14.0"
+  }
+}
